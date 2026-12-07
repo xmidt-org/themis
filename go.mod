@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/themis/v2 instead.
 module github.com/xmidt-org/themis/v2
 
 go 1.27.3
