@@ -16,7 +16,7 @@ require (
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
 	github.com/xmidt-org/arrange v0.5.12
-	github.com/xmidt-org/candlelight v0.4.2
+	github.com/xmidt-org/candlelight v0.4.3
 	github.com/xmidt-org/sallust v0.2.10
 	go.opentelemetry.io/contrib/instrumentation/github.com/gorilla/mux/otelmux v0.72.0
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
